@@ -26,7 +26,7 @@ DATA_DIR = "data"
 ECBOX_URL = "https://sites.ecmwf.int/ecbox/POF_DATA/s/dav/data"
 ECBOX_AUTH = (
     "ecbox",
-    "1vXbp0THtxZkla015skARAqTnf2DxxoQS0qlwrgpKiIGpPRKLtXklYO39tOJTXtnZrxP16WZs99iSoFgTTAy3orpmjykOBAO7CVk5RQIWFvZFhiSv0Ev3O3",
+    "70k6zjpGtlrHzroj9qWk3GvJGhIsN8Pmu2bWdQ3oKpHn3Jf35Qkp20gaynKFc1DdXS7xIHqK5m8SJzYFXpQTAvQLBQ1jygrO33epIMKpS6HaFNnRaw2Y",
 )
 
 # POP_2020 is GRIB2 on the ERA5-Land 0.1 degree grid (90N -> 90S, 0 -> 359.9E).
